@@ -1,0 +1,788 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fbfaf6;
+    color: #344b3d;
+    line-height: 1.6;
+}
+
+:root {
+    --green: #344b3d;
+    --sage: #dce5d8;
+    --beige: #f5f1e8;
+    --brown: #a17c5e;
+    --ivory: #fbfaf6;
+}
+
+/* NAVBAR */
+
+header {
+    background: var(--ivory);
+    border-bottom: 1px solid #e9e7df;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1200px;
+    min-height: 78px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    letter-spacing: -1px;
+}
+
+.logo span,
+.about-logo span {
+    color: var(--brown);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--green);
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--brown);
+}
+
+.nav-btn {
+    text-decoration: none;
+    background: var(--green);
+    color: white;
+    padding: 12px 18px;
+    font-size: 12px;
+    border-radius: 3px;
+}
+
+.nav-btn:hover {
+    background: var(--brown);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 600px;
+    padding: 80px 8%;
+    background: var(--beige);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.small-heading {
+    color: var(--brown);
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.15;
+    color: var(--green);
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.compare-content h2 span,
+.checklist-content h2 span,
+.about-content h2 span {
+    color: var(--brown);
+}
+
+.hero-text {
+    color: #72786f;
+    margin: 25px 0;
+    font-size: 14px;
+    max-width: 470px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.primary-btn {
+    background: var(--green);
+    color: white;
+    padding: 14px 22px;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.primary-btn:hover {
+    background: var(--brown);
+}
+
+.secondary-btn {
+    color: var(--green);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero-note {
+    margin-top: 40px;
+    font-size: 11px;
+    color: #85877e;
+}
+
+.hero-image {
+    position: relative;
+    width: 43%;
+    max-width: 470px;
+    height: 410px;
+    flex-shrink: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 180px 180px 5px 5px;
+}
+
+.image-label {
+    position: absolute;
+    bottom: 20px;
+    right: -15px;
+    background: var(--ivory);
+    padding: 15px 22px;
+    text-align: center;
+    border-radius: 50%;
+}
+
+.image-label h3 {
+    font-family: Georgia, serif;
+}
+
+.image-label p {
+    font-size: 10px;
+    color: var(--brown);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 90px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2,
+.compare-content h2,
+.checklist-content h2,
+.about-content h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 4vw, 45px);
+    line-height: 1.2;
+}
+
+.section-heading > p:last-child {
+    color: #777d72;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* EXPLORE */
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.feature-card {
+    background: #f2f0e8;
+    padding: 32px;
+    min-height: 260px;
+    border: 1px solid #ebe8df;
+}
+
+.feature-card.highlighted {
+    background: #e3e9df;
+}
+
+.feature-icon {
+    font-size: 32px;
+    color: var(--brown);
+    margin-bottom: 20px;
+}
+
+.number {
+    color: var(--brown);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.feature-card h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.feature-card > p:last-child {
+    color: #777d72;
+    font-size: 12px;
+}
+
+/* COMPARISON */
+
+.compare {
+    background: #e9eee6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 55px;
+}
+
+.compare-content {
+    max-width: 420px;
+}
+
+.compare-content > p:not(.small-heading) {
+    color: #72786f;
+    font-size: 13px;
+    margin: 20px 0;
+}
+
+.compare-content ul {
+    list-style: none;
+}
+
+.compare-content li {
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+.compare-content li::first-letter {
+    color: var(--brown);
+}
+
+.comparison-box {
+    width: 55%;
+    max-width: 600px;
+    background: white;
+    padding: 28px;
+    box-shadow: 0 15px 40px #344b3d12;
+}
+
+.comparison-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.comparison-header h3 {
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.comparison-header span {
+    background: var(--beige);
+    color: var(--brown);
+    font-size: 9px;
+    padding: 5px 8px;
+}
+
+.budget {
+    font-size: 11px;
+    margin: 20px 0;
+    color: #777d72;
+}
+
+.budget strong {
+    color: var(--green);
+}
+
+.products {
+    display: grid;
+    grid-template-columns: 1fr 35px 1fr;
+    align-items: center;
+    gap: 8px;
+}
+
+.product {
+    background: #f5f3ec;
+    text-align: center;
+    padding: 20px 8px;
+}
+
+.product-image {
+    font-size: 35px;
+}
+
+.product-type {
+    color: var(--brown);
+    font-size: 9px;
+    margin-top: 10px;
+}
+
+.product h3 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    margin: 5px 0;
+}
+
+.product h2 {
+    color: var(--green);
+    font-size: 17px;
+}
+
+.product > p:last-child {
+    font-size: 10px;
+    color: #777d72;
+    margin-top: 8px;
+}
+
+.versus {
+    color: var(--brown);
+    font-size: 12px;
+    text-align: center;
+}
+
+.comparison-details {
+    background: #e5ebdf;
+    margin-top: 18px;
+    padding: 16px;
+}
+
+.comparison-details h3 {
+    font-size: 12px;
+}
+
+.comparison-details p,
+.sample-note {
+    color: #777d72;
+    font-size: 10px;
+    margin-top: 6px;
+}
+
+.sample-note {
+    margin-top: 12px;
+}
+
+/* CATEGORIES */
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    min-height: 240px;
+    padding: 28px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.laptop {
+    background: #dce5d8;
+}
+
+.phone {
+    background: #eee4d8;
+}
+
+.audio {
+    background: #ead9d3;
+}
+
+.category-icon {
+    position: absolute;
+    top: 20px;
+    left: 28px;
+    font-size: 35px;
+}
+
+.category-card > p {
+    position: absolute;
+    top: 25px;
+    right: 28px;
+    font-size: 11px;
+    color: var(--brown);
+}
+
+.category-card h3 {
+    font-family: Georgia, serif;
+    font-size: 26px;
+}
+
+.category-card span {
+    color: #72786f;
+    font-size: 11px;
+}
+
+.category-card a {
+    color: var(--green);
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+/* CHECKLIST */
+
+.checklist {
+    background: var(--beige);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.checklist-content {
+    max-width: 440px;
+}
+
+.checklist-content > p:last-child {
+    color: #777d72;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+.checklist-box {
+    background: white;
+    padding: 30px;
+    width: 50%;
+    max-width: 550px;
+}
+
+.checklist-box h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.checklist-box label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid #eee;
+    padding: 13px 0;
+    font-size: 11px;
+    color: #626b61;
+    cursor: pointer;
+}
+
+.checklist-box input {
+    accent-color: var(--green);
+    width: 15px;
+    height: 15px;
+}
+
+/* ABOUT */
+
+.about {
+    background: #f0eee6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+
+.about-logo {
+    font-family: Georgia, serif;
+    font-size: 70px;
+    font-weight: bold;
+    color: var(--green);
+    flex-shrink: 0;
+}
+
+.about-content {
+    max-width: 650px;
+}
+
+.about-content > p:not(.small-heading) {
+    color: #72786f;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* FINAL SECTION */
+
+.final-section {
+    background: var(--green);
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.final-section .small-heading {
+    color: #c7b49a;
+}
+
+.final-section h2 {
+    font-family: Georgia, serif;
+    color: white;
+    font-size: clamp(30px, 4vw, 44px);
+    margin-bottom: 28px;
+}
+
+.final-section h2 span {
+    color: #d2b99b;
+}
+
+.final-btn {
+    display: inline-block;
+    background: var(--beige);
+    color: var(--green);
+    padding: 14px 22px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.final-btn:hover {
+    background: white;
+}
+
+/* FOOTER */
+
+footer {
+    background: #26392d;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+footer .logo span {
+    color: #c7a887;
+}
+
+footer > p {
+    color: #d9ded5;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+footer .copyright {
+    font-size: 10px;
+    margin-top: 18px;
+    color: #aeb9ac;
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        width: 94%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 65px 5%;
+        gap: 30px;
+    }
+
+    .hero-image {
+        height: 340px;
+    }
+
+    .compare,
+    .checklist {
+        gap: 30px;
+    }
+
+    .section {
+        padding: 70px 5%;
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px 0;
+        gap: 15px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 6%;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-text {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 85%;
+        height: 320px;
+        margin-top: 20px;
+    }
+
+    .feature-container,
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        min-height: auto;
+    }
+
+    .compare,
+    .checklist,
+    .about {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .compare-content,
+    .comparison-box,
+    .checklist-content,
+    .checklist-box {
+        width: 100%;
+        max-width: none;
+    }
+
+    .about {
+        text-align: center;
+        align-items: center;
+    }
+
+    .about-logo {
+        font-size: 55px;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+}
+
+/* SMALL MOBILE PHONES */
+
+@media (max-width: 420px) {
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        gap: 10px 14px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-image {
+        width: 90%;
+        height: 270px;
+    }
+
+    .products {
+        grid-template-columns: 1fr 25px 1fr;
+        gap: 4px;
+    }
+
+    .comparison-box {
+        padding: 16px;
+    }
+
+    .product {
+        padding: 15px 4px;
+    }
+
+    .product h3 {
+        font-size: 14px;
+    }
+
+    .section-heading h2,
+    .compare-content h2,
+    .checklist-content h2,
+    .about-content h2 {
+        font-size: 32px;
+    }
+
+    .checklist-box {
+        padding: 20px 15px;
+    }
+
+}
